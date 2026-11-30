@@ -33,3 +33,4 @@ for k = 1:N
     y = y + p*yk(k);                            
 end
 end
+%zad1
